@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-T1M927WNSS"></script>
@@ -11,18 +11,51 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Shrey Pandit — Research Scientist at Salesforce AI Research. Research on reasoning, verification, hallucination detection, and agents in large language models.">
     <title>Shrey Pandit</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Noto+Serif+Devanagari:wght@400..600&display=swap" rel="stylesheet">
+    <meta name="description" content="Shrey Pandit — Research Scientist at Salesforce AI Research. Research on reasoning, verification, hallucination detection, and agents in large language models.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shrey Pandit">
+    <meta property="og:description" content="Research Scientist at Salesforce AI Research, working on reasoning, verification, and agents in large language models.">
+    <meta property="og:url" content="https://shreypandit.github.io/">
+    <meta property="og:image" content="https://shreypandit.github.io/images/Profile.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#101215" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.className = d.className.replace("no-js", "js");
+            try { var t = localStorage.getItem("theme"); if (t) d.dataset.theme = t; } catch (e) {}
+        })();
+    </script>
+    <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/site.js" defer></script>
 </head>
 <body>
-    <nav class="site-nav">
-        <div class="container">
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+        <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+        <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M2 9.5 12 4.5l10 5-10 5z"/><path d="M6 11.5v4.5c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9.5v5.5"/></symbol>
+        <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-nav">
+        <nav class="nav-inner" aria-label="Main">
             <a class="brand" href="index.html">Shrey Pandit</a>
-            <ul>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#research">Research</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#news">News</a></li>
                 <li><a href="#publications">Publications</a></li>
@@ -30,29 +63,38 @@
                 <li><a href="teaching.html">Teaching</a></li>
                 <li><a href="talks.html">Talks</a></li>
             </ul>
-        </div>
-    </nav>
+            <div class="nav-actions">
+                <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark theme">
+                    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                </button>
+                <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+                    <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
 
     <div class="layout">
         <aside class="sidebar">
-            <img src="images/Profile.jpg" alt="Portrait of Shrey Pandit" class="side-portrait">
+            <img src="images/Profile.jpg" alt="Portrait of Shrey Pandit" class="portrait" width="600" height="600">
             <h1>Shrey Pandit</h1>
             <p class="name-devanagari" lang="hi">श्रेय पंडित</p>
             <p class="side-role">Research Scientist<br><a href="https://www.salesforceairesearch.com/" target="_blank" rel="noopener">Salesforce AI Research</a></p>
-            <p class="side-loc">Palo Alto, California</p>
-            <p class="side-links">
-                <a href="mailto:shreypandit@utexas.edu">Email</a><span class="sep" aria-hidden="true">/</span>
-                <a href="shrey_pandit_cv.pdf" target="_blank">CV</a><span class="sep" aria-hidden="true">/</span>
-                <a href="https://scholar.google.com/citations?user=a-dG59sAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><span class="sep" aria-hidden="true">/</span>
-                <a href="https://github.com/ShreyPandit" target="_blank" rel="noopener">GitHub</a><span class="sep" aria-hidden="true">/</span>
-                <a href="https://linkedin.com/in/shreypandit/" target="_blank" rel="noopener">LinkedIn</a>
-            </p>
+            <p class="side-loc"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Palo Alto, California</p>
+            <ul class="side-links">
+                <li><a href="mailto:shreypandit@utexas.edu"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a></li>
+                <li><a href="shrey_pandit_cv.pdf" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>CV</a></li>
+                <li><a href="https://scholar.google.com/citations?user=a-dG59sAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a></li>
+                <li><a href="https://github.com/ShreyPandit" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+                <li><a href="https://linkedin.com/in/shreypandit/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+            </ul>
         </aside>
 
         <div class="main-col">
-        <main>
-            <section id="about" class="bio">
-                <p>I am a Research Scientist at Salesforce AI Research in Palo Alto, where I work with <a href="https://raihanjoty.github.io/" target="_blank" rel="noopener">Dr.&nbsp;Shafiq Joty</a>. Language models now produce fluent answers faster than anyone can check them, so most of my work is on verification: judging a model&rsquo;s reasoning step by step rather than taking its conclusions on trust.</p>
+        <main id="main">
+            <section id="about" class="bio" aria-label="About">
+                <p class="lede">I am a Research Scientist at Salesforce AI Research in Palo Alto, where I work with <a href="https://raihanjoty.github.io/" target="_blank" rel="noopener">Dr.&nbsp;Shafiq Joty</a>. Language models now produce fluent answers faster than anyone can check them, so most of my work is on verification: judging a model&rsquo;s reasoning step by step rather than taking its conclusions on trust.</p>
 
                 <p><a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, our ACL 2026 paper, asks whether verifiers can find the faulty step in a solution to an open-ended mathematics problem instead of only grading its final answer. <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch</a> uses reinforcement learning to train a single agent that reasons and searches on its own, and a related project <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">synthesizes training data for web agents</a> of progressively increasing difficulty. A second thread makes mixture-of-experts models cheaper to train, most recently in <a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> at ICML 2026.</p>
 
@@ -61,359 +103,427 @@
                 <p>At the University of Texas at Austin I completed an M.S. in Computer Science, advised by <a href="https://www.cs.utexas.edu/~gdurrett/" target="_blank" rel="noopener">Dr.&nbsp;Greg Durrett</a> and <a href="https://yingding.ischool.utexas.edu/" target="_blank" rel="noopener">Dr.&nbsp;Ying Ding</a>. My thesis research in the AI Health Lab produced <a href="https://medhallu.github.io/" target="_blank" rel="noopener">MedHallu</a>, an EMNLP 2025 benchmark for detecting medical hallucinations, and <a href="https://teachingwithlies.github.io/" target="_blank" rel="noopener">Teaching with Lies</a>, which trains compact hallucination detectors; alongside it I worked with Dr.&nbsp;Durrett on repairing model-written programs and on <a href="https://arxiv.org/abs/2407.06249" target="_blank" rel="noopener">CodeUpdateArena</a>, and spent the summer of 2024 at Salesforce on <a href="https://arxiv.org/abs/2409.09916" target="_blank" rel="noopener">SFR-RAG</a>. After graduating in 2025 I returned to Salesforce &mdash; and to the question of telling correct reasoning from convincing reasoning.</p>
             </section>
 
+            <section id="research">
+                <div class="section-head">
+                    <h2>Selected research</h2>
+                </div>
+                <div class="feature-grid">
+                    <a class="feature" href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">
+                        <span class="feature-meta"><span class="topic" data-topic="verify">Verification</span><span class="venue peer">ACL 2026</span></span>
+                        <h3>Hard2Verify</h3>
+                        <p>A human-annotated benchmark asking whether verifiers can find the faulty step in a solution to an open-ended math problem, not just grade its final answer.</p>
+                        <span class="feature-cta">Read the paper<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
+                    <a class="feature" href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">
+                        <span class="feature-meta"><span class="topic" data-topic="agents">Agents</span><span class="venue">Technical report</span></span>
+                        <h3>SFR-DeepResearch</h3>
+                        <p>Reinforcement learning for a single agent that reasons, searches the web, and manages its own memory to carry out long research tasks.</p>
+                        <span class="feature-cta">Read the paper<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
+                    <a class="feature" href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">
+                        <span class="feature-meta"><span class="topic" data-topic="efficient">Efficiency</span><span class="venue peer">ICML 2026</span></span>
+                        <h3>Least-Loaded Expert Parallelism</h3>
+                        <p>Reroutes excess tokens from overloaded devices to underused ones, so imbalanced mixture-of-experts models run faster with less memory.</p>
+                        <span class="feature-cta">Read the paper<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
+                    <a class="feature" href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">
+                        <span class="feature-meta"><span class="topic" data-topic="verify">Hallucination</span><span class="venue peer">EMNLP 2025</span></span>
+                        <h3>MedHallu</h3>
+                        <p>The first benchmark designed specifically for detecting medical hallucinations in LLMs: 10,000 question–answer pairs stratified by difficulty.</p>
+                        <span class="feature-cta">Read the paper<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
+                </div>
+            </section>
+
             <section id="education">
-                <h2>Education</h2>
-                <ul class="edu-list">
-                    <li>
-                        <span class="logo-tile"><img src="images/UTLogo.png" alt="" aria-hidden="true"></span>
-                        <span class="edu-text">
-                            <strong>University of Texas at Austin</strong>
-                            <span class="edu-degree">M.S. in Computer Science &middot; advised by Greg Durrett and Ying Ding</span>
-                        </span>
-                        <span class="entry-dates">2023 – 2025</span>
+                <div class="section-head">
+                    <h2>Education</h2>
+                </div>
+                <ul class="edu-grid">
+                    <li class="edu-card">
+                        <span class="logo-tile"><img src="images/logos/ut-austin.png" alt="" width="48" height="48"></span>
+                        <div>
+                            <h3>University of Texas at Austin</h3>
+                            <p class="edu-degree">M.S. in Computer Science &middot; advised by Greg Durrett and Ying Ding</p>
+                            <span class="dates">2023 – 2025</span>
+                        </div>
                     </li>
-                    <li>
-                        <span class="logo-tile"><img src="images/bits.png" alt="" aria-hidden="true"></span>
-                        <span class="edu-text">
-                            <strong>BITS Pilani, Goa Campus</strong>
-                            <span class="edu-degree">B.E. in Computer Science, minor in Data Science &middot; thesis at Microsoft Research India</span>
-                        </span>
-                        <span class="entry-dates">2019 – 2023</span>
+                    <li class="edu-card">
+                        <span class="logo-tile"><img src="images/logos/bits-pilani.png" alt="" width="48" height="48"></span>
+                        <div>
+                            <h3>BITS Pilani, Goa Campus</h3>
+                            <p class="edu-degree">B.E. in Computer Science, minor in Data Science &middot; thesis at Microsoft Research India</p>
+                            <span class="dates">2019 – 2023</span>
+                        </div>
                     </li>
                 </ul>
             </section>
 
             <section id="news">
-                <h2>News</h2>
-                <ul class="news-list">
-                    <li><span class="news-date">Aug 2026</span><span class="news-text">New preprint: <a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value</a> — token-credit checks for on-policy self-distillation.</span></li>
-                    <li><span class="news-date">Jul 2026</span><span class="news-text">New preprint: <a href="https://arxiv.org/abs/2607.01844" target="_blank" rel="noopener">Mixture-of-Parallelisms</a> — a memory-efficient training stack for trillion-parameter MoE models.</span></li>
-                    <li><span class="news-date">Jul 2026</span><span class="news-text"><a href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">Hard2Verify</a> appears at ACL 2026 as a main-conference long paper.</span></li>
-                    <li><span class="news-date">May 2026</span><span class="news-text"><a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> is accepted at ICML 2026.</span></li>
-                    <li><span class="news-date">Oct 2025</span><span class="news-text">Two new preprints: <a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, a step-level verification benchmark for frontier math, and <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">Synthesizing Agentic Data for Web Agents</a>.</span></li>
-                    <li><span class="news-date">Oct 2025</span><span class="news-text">Spoke at Dreamforce 2025: &ldquo;<a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">How to Build Flexible Deep Research Agents</a>&rdquo; — recording on YouTube.</span></li>
-                    <li><span class="news-date">Sep 2025</span><span class="news-text">New technical report: <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch</a> — reinforcement learning for autonomously reasoning single agents.</span></li>
-                    <li><span class="news-date">Aug 2025</span><span class="news-text"><a href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">MedHallu</a> is accepted at EMNLP 2025 (main conference).</span></li>
-                    <li><span class="news-date">Jun 2025</span><span class="news-text">New preprint: <a href="https://arxiv.org/abs/2506.03097" target="_blank" rel="noopener">EgoVLM</a> — policy optimization for egocentric video understanding.</span></li>
-                    <li><span class="news-date">May 2025</span><span class="news-text">Joined <a href="https://www.salesforceairesearch.com/" target="_blank" rel="noopener">Salesforce AI Research</a> as a Research Scientist, and graduated with an M.S. in Computer Science from UT Austin.</span></li>
-                    <li><span class="news-date">May 2025</span><span class="news-text">New preprint: <a href="https://arxiv.org/abs/2505.17558" target="_blank" rel="noopener">Teaching with Lies</a> — curriculum DPO on synthetic negatives for hallucination detection.</span></li>
-                </ul>
-                <details class="older-news">
-                    <summary>Older news</summary>
-                    <ul class="news-list">
-                        <li><span class="news-date">Feb 2025</span><span class="news-text">New preprint: <a href="https://arxiv.org/abs/2502.14302" target="_blank" rel="noopener">MedHallu</a> — a comprehensive benchmark for detecting medical hallucinations in LLMs.</span></li>
-                        <li><span class="news-date">Jan 2025</span><span class="news-text"><a href="https://arxiv.org/abs/2410.03727" target="_blank" rel="noopener">FaithEval</a> is accepted at ICLR 2025.</span></li>
-                        <li><span class="news-date">Sep 2024</span><span class="news-text">Technical report: <a href="https://arxiv.org/abs/2409.09916" target="_blank" rel="noopener">SFR-RAG</a> — towards contextually faithful LLMs.</span></li>
-                        <li><span class="news-date">Jun 2024</span><span class="news-text">Joined Salesforce AI Research in Palo Alto as a research intern.</span></li>
-                        <li><span class="news-date">May 2024</span><span class="news-text"><a href="https://aclanthology.org/2024.findings-naacl.114/" target="_blank" rel="noopener">AdaPT</a> is accepted at NAACL 2024 (Findings).</span></li>
-                        <li><span class="news-date">Aug 2023</span><span class="news-text">Started my M.S. in Computer Science at UT Austin.</span></li>
-                        <li><span class="news-date">May 2023</span><span class="news-text"><a href="https://aclanthology.org/2023.acl-long.878/" target="_blank" rel="noopener">Our study on model compression and fairness</a> is accepted at ACL 2023.</span></li>
-                        <li><span class="news-date">Jan 2023</span><span class="news-text">Selected for Google Research Week; started a project at APPCAIR Lab in collaboration with TCS Research.</span></li>
-                        <li><span class="news-date">Jul 2022</span><span class="news-text">Joined Microsoft Research, Bengaluru as a research intern.</span></li>
-                        <li><span class="news-date">May 2022</span><span class="news-text"><a href="https://aclanthology.org/2022.naacl-main.127/" target="_blank" rel="noopener">CIAug</a> is accepted at NAACL 2022 and <a href="https://aclanthology.org/2022.acl-short.67/" target="_blank" rel="noopener">DMix</a> at ACL 2022.</span></li>
-                        <li><span class="news-date">May 2022</span><span class="news-text">Selected as a Google Summer of Code contributor with Red Hen Lab.</span></li>
-                    </ul>
+                <div class="section-head">
+                    <h2>News</h2>
+                </div>
+                <ol class="timeline recent">
+                    <li><time datetime="2026-08">Aug 2026</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value</a> — token-credit checks for on-policy self-distillation.</p></li>
+                    <li><time datetime="2026-07">Jul 2026</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2607.01844" target="_blank" rel="noopener">Mixture-of-Parallelisms</a> — a memory-efficient training stack for trillion-parameter MoE models.</p></li>
+                    <li><time datetime="2026-07">Jul 2026</time><p class="tl-body"><a href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">Hard2Verify</a> appears at ACL 2026 as a main-conference long paper.</p></li>
+                    <li><time datetime="2026-05">May 2026</time><p class="tl-body"><a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> is accepted at ICML 2026.</p></li>
+                    <li><time datetime="2025-10">Oct 2025</time><p class="tl-body">Two new preprints: <a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, a step-level verification benchmark for frontier math, and <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">Synthesizing Agentic Data for Web Agents</a>.</p></li>
+                    <li><time datetime="2025-10">Oct 2025</time><p class="tl-body">Spoke at Dreamforce 2025: &ldquo;<a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">How to Build Flexible Deep Research Agents</a>&rdquo; — recording on YouTube.</p></li>
+                </ol>
+                <details class="more-news">
+                    <summary><span class="label-more">Show 16 earlier updates</span><span class="label-less">Show fewer</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <ol class="timeline">
+                        <li><time datetime="2025-09">Sep 2025</time><p class="tl-body">New technical report: <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch</a> — reinforcement learning for autonomously reasoning single agents.</p></li>
+                        <li><time datetime="2025-08">Aug 2025</time><p class="tl-body"><a href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">MedHallu</a> is accepted at EMNLP 2025 (main conference).</p></li>
+                        <li><time datetime="2025-06">Jun 2025</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2506.03097" target="_blank" rel="noopener">EgoVLM</a> — policy optimization for egocentric video understanding.</p></li>
+                        <li><time datetime="2025-05">May 2025</time><p class="tl-body">Joined <a href="https://www.salesforceairesearch.com/" target="_blank" rel="noopener">Salesforce AI Research</a> as a Research Scientist, and graduated with an M.S. in Computer Science from UT Austin.</p></li>
+                        <li><time datetime="2025-05">May 2025</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2505.17558" target="_blank" rel="noopener">Teaching with Lies</a> — curriculum DPO on synthetic negatives for hallucination detection.</p></li>
+                        <li><time datetime="2025-02">Feb 2025</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2502.14302" target="_blank" rel="noopener">MedHallu</a> — a comprehensive benchmark for detecting medical hallucinations in LLMs.</p></li>
+                        <li><time datetime="2025-01">Jan 2025</time><p class="tl-body"><a href="https://arxiv.org/abs/2410.03727" target="_blank" rel="noopener">FaithEval</a> is accepted at ICLR 2025.</p></li>
+                        <li><time datetime="2024-09">Sep 2024</time><p class="tl-body">Technical report: <a href="https://arxiv.org/abs/2409.09916" target="_blank" rel="noopener">SFR-RAG</a> — towards contextually faithful LLMs.</p></li>
+                        <li><time datetime="2024-06">Jun 2024</time><p class="tl-body">Joined Salesforce AI Research in Palo Alto as a research intern.</p></li>
+                        <li><time datetime="2024-05">May 2024</time><p class="tl-body"><a href="https://aclanthology.org/2024.findings-naacl.114/" target="_blank" rel="noopener">AdaPT</a> is accepted at NAACL 2024 (Findings).</p></li>
+                        <li><time datetime="2023-08">Aug 2023</time><p class="tl-body">Started my M.S. in Computer Science at UT Austin.</p></li>
+                        <li><time datetime="2023-05">May 2023</time><p class="tl-body"><a href="https://aclanthology.org/2023.acl-long.878/" target="_blank" rel="noopener">Our study on model compression and fairness</a> is accepted at ACL 2023.</p></li>
+                        <li><time datetime="2023-01">Jan 2023</time><p class="tl-body">Selected for Google Research Week; started a project at APPCAIR Lab in collaboration with TCS Research.</p></li>
+                        <li><time datetime="2022-07">Jul 2022</time><p class="tl-body">Joined Microsoft Research, Bengaluru as a research intern.</p></li>
+                        <li><time datetime="2022-05">May 2022</time><p class="tl-body"><a href="https://aclanthology.org/2022.naacl-main.127/" target="_blank" rel="noopener">CIAug</a> is accepted at NAACL 2022 and <a href="https://aclanthology.org/2022.acl-short.67/" target="_blank" rel="noopener">DMix</a> at ACL 2022.</p></li>
+                        <li><time datetime="2022-05">May 2022</time><p class="tl-body">Selected as a Google Summer of Code contributor with Red Hen Lab.</p></li>
+                    </ol>
                 </details>
             </section>
 
             <section id="publications">
-                <h2>Publications</h2>
-                <p class="pub-note">Also on <a href="https://scholar.google.com/citations?user=a-dG59sAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
-
-                <h3 class="pub-year">2026</h3>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">Hard2Verify: A Step-Level Verification Benchmark for Open-Ended Frontier Math</a></div>
-                    <div class="pub-authors"><strong>Shrey Pandit</strong>, Austin Xu, Xuan-Phi Nguyen, Yifei Ming, Caiming Xiong, Shafiq Joty</div>
-                    <div class="pub-venue">ACL 2026</div>
-                    <div class="pub-links">
-                        <a href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">paper</a>
-                        <a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">arXiv</a>
-                        <a href="https://github.com/SalesforceAIResearch/Hard2Verify" target="_blank" rel="noopener">code</a>
-                        <a href="https://huggingface.co/datasets/Salesforce/Hard2Verify" target="_blank" rel="noopener">dataset</a>
-                    </div>
+                <div class="section-head">
+                    <h2>Publications</h2>
+                    <a class="head-link" href="https://scholar.google.com/citations?user=a-dG59sAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
                 </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism: Load Balancing An Imbalanced Mixture-of-Experts</a></div>
-                    <div class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Austin Xu, Caiming Xiong, Shafiq Joty</div>
-                    <div class="pub-venue">ICML 2026</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">arXiv</a>
+                <div class="pub-toolbar">
+                    <div class="filter-group" role="group" aria-label="Filter publications">
+                        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+                        <button class="chip" type="button" data-filter="selected" aria-pressed="false">Selected</button>
+                        <button class="chip" type="button" data-filter="first" aria-pressed="false">First author</button>
+                        <button class="chip" type="button" data-filter="verify" aria-pressed="false"><span class="topic-dot" data-topic="verify"></span>Verification &amp; hallucination</button>
+                        <button class="chip" type="button" data-filter="agents" aria-pressed="false"><span class="topic-dot" data-topic="agents"></span>Agents &amp; RL</button>
+                        <button class="chip" type="button" data-filter="efficient" aria-pressed="false"><span class="topic-dot" data-topic="efficient"></span>Efficient training</button>
                     </div>
+                    <span class="pub-count" aria-live="polite">19 entries</span>
                 </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation</a></div>
-                    <div class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Yiran Zhao, Anurag Koul, Zeyu Liu, Shafiq Joty</div>
-                    <div class="pub-venue">arXiv preprint</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">arXiv</a>
-                    </div>
+                <div class="pub-year-group">
+                    <h3 class="pub-year">2026</h3>
+                    <ol class="pub-list">
+                        <li class="pub" data-tags="selected first verify">
+                            <h4 class="pub-title"><a href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">Hard2Verify: A Step-Level Verification Benchmark for Open-Ended Frontier Math</a></h4>
+                            <p class="pub-authors"><strong>Shrey Pandit</strong>, Austin Xu, Xuan-Phi Nguyen, Yifei Ming, Caiming Xiong, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">ACL 2026</span>
+                                <a class="link-pill" href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://github.com/SalesforceAIResearch/Hard2Verify" target="_blank" rel="noopener">Code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://huggingface.co/datasets/Salesforce/Hard2Verify" target="_blank" rel="noopener">Dataset<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="verify">Verification &amp; hallucination</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="selected efficient">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism: Load Balancing An Imbalanced Mixture-of-Experts</a></h4>
+                            <p class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Austin Xu, Caiming Xiong, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">ICML 2026</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="efficient">Efficient training</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="agents">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation</a></h4>
+                            <p class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Yiran Zhao, Anurag Koul, Zeyu Liu, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue">arXiv preprint</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="agents">Agents &amp; RL</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="efficient">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2607.01844" target="_blank" rel="noopener">Mixture-of-Parallelisms: Towards Memory-Efficient Training Stack for Mixture-of-Experts Models</a></h4>
+                            <p class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Yiran Zhao, Semih Yavuz, Silvio Savarese, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue">arXiv preprint</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2607.01844" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="efficient">Efficient training</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="agents">
+                            <h4 class="pub-title">Systems and Methods for Building Artificial Intelligence Agents</h4>
+                            <p class="pub-authors">Shafiq Joty, Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, et&nbsp;al.</p>
+                            <div class="pub-meta">
+                                <span class="venue">U.S. Patent Application 19/043,190</span>
+                                <span class="topic" data-topic="agents">Agents &amp; RL</span>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2607.01844" target="_blank" rel="noopener">Mixture-of-Parallelisms: Towards Memory-Efficient Training Stack for Mixture-of-Experts Models</a></div>
-                    <div class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Yiran Zhao, Semih Yavuz, Silvio Savarese, Shafiq Joty</div>
-                    <div class="pub-venue">arXiv preprint</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2607.01844" target="_blank" rel="noopener">arXiv</a>
-                    </div>
+                <div class="pub-year-group">
+                    <h3 class="pub-year">2025</h3>
+                    <ol class="pub-list">
+                        <li class="pub" data-tags="selected first verify">
+                            <h4 class="pub-title"><a href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">MedHallu: A Comprehensive Benchmark for Detecting Medical Hallucinations in Large Language Models</a></h4>
+                            <p class="pub-authors"><strong>Shrey Pandit</strong>, Jiawei Xu, Junyuan Hong, Zhangyang Wang, Tianlong Chen, Kaidi Xu, Ying Ding</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">EMNLP 2025</span>
+                                <a class="link-pill" href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://arxiv.org/abs/2502.14302" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://medhallu.github.io/" target="_blank" rel="noopener">Website<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="verify">Verification &amp; hallucination</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="selected verify">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2410.03727" target="_blank" rel="noopener">FaithEval: Can Your Language Model Stay Faithful to Context, Even If &ldquo;The Moon Is Made of Marshmallows&rdquo;</a></h4>
+                            <p class="pub-authors">Yifei Ming, Senthil Purushwalkam, <strong>Shrey Pandit</strong>, Zixuan Ke, Xuan-Phi Nguyen, Caiming Xiong, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">ICLR 2025</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2410.03727" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="verify">Verification &amp; hallucination</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="selected agents">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch: Towards Effective Reinforcement Learning for Autonomously Reasoning Single Agents</a></h4>
+                            <p class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Revanth Gangi Reddy, Austin Xu, Silvio Savarese, Caiming Xiong, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue">Salesforce AI Research technical report</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="agents">Agents &amp; RL</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="first agents">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">Synthesizing Agentic Data for Web Agents with Progressive Difficulty Enhancement Mechanisms</a></h4>
+                            <p class="pub-authors"><strong>Shrey Pandit</strong>, Xuan-Phi Nguyen, Yifei Ming, Austin Xu, Jiayu Wang, Caiming Xiong, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue">arXiv preprint</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="agents">Agents &amp; RL</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="first verify">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2505.17558" target="_blank" rel="noopener">Teaching with Lies: Curriculum DPO on Synthetic Negatives for Hallucination Detection</a></h4>
+                            <p class="pub-authors"><strong>Shrey Pandit</strong>, Ashwin Vinod, Liu Leqi, Ying Ding</p>
+                            <div class="pub-meta">
+                                <span class="venue">arXiv preprint</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2505.17558" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://teachingwithlies.github.io/" target="_blank" rel="noopener">Website<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="verify">Verification &amp; hallucination</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="agents">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2506.03097" target="_blank" rel="noopener">EgoVLM: Policy Optimization for Egocentric Video Understanding</a></h4>
+                            <p class="pub-authors">Ashwin Vinod, <strong>Shrey Pandit</strong>, Aditya Vavre, Linshen Liu</p>
+                            <div class="pub-meta">
+                                <span class="venue">arXiv preprint</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2506.03097" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="agents">Agents &amp; RL</span>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
-
-                <div class="pub">
-                    <div class="pub-title">Systems and Methods for Building Artificial Intelligence Agents</div>
-                    <div class="pub-authors">Shafiq Joty, Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, et&nbsp;al.</div>
-                    <div class="pub-venue">U.S. Patent Application 19/043,190</div>
+                <div class="pub-year-group">
+                    <h3 class="pub-year">2024</h3>
+                    <ol class="pub-list">
+                        <li class="pub" data-tags="selected verify">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2409.09916" target="_blank" rel="noopener">SFR-RAG: Towards Contextually Faithful LLMs</a></h4>
+                            <p class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Senthil Purushwalkam, Austin Xu, Hailin Chen, Yifei Ming, Zixuan Ke, Silvio Savarese, Caiming Xiong, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue">Salesforce AI Research technical report</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2409.09916" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://blog.salesforceairesearch.com/sfr-rag/" target="_blank" rel="noopener">Blog<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="verify">Verification &amp; hallucination</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2407.06249" target="_blank" rel="noopener">CodeUpdateArena: Benchmarking Knowledge Editing on API Updates</a></h4>
+                            <p class="pub-authors">Zeyu Leo Liu, <strong>Shrey Pandit</strong>, Xi Ye, Eunsol Choi, Greg Durrett</p>
+                            <div class="pub-meta">
+                                <span class="venue">arXiv preprint</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2407.06249" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="">
+                            <h4 class="pub-title"><a href="https://aclanthology.org/2024.findings-naacl.114/" target="_blank" rel="noopener">AdaPT: A Set of Guidelines for Hyperbolic Multimodal Multilingual NLP</a></h4>
+                            <p class="pub-authors">Ramit Sawhney, <strong>Shrey Pandit</strong>, Vishwa Shah, Megh Thakkar, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">Findings of NAACL 2024</span>
+                                <a class="link-pill" href="https://aclanthology.org/2024.findings-naacl.114/" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
-
-                <h3 class="pub-year">2025</h3>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">MedHallu: A Comprehensive Benchmark for Detecting Medical Hallucinations in Large Language Models</a></div>
-                    <div class="pub-authors"><strong>Shrey Pandit</strong>, Jiawei Xu, Junyuan Hong, Zhangyang Wang, Tianlong Chen, Kaidi Xu, Ying Ding</div>
-                    <div class="pub-venue">EMNLP 2025</div>
-                    <div class="pub-links">
-                        <a href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">paper</a>
-                        <a href="https://arxiv.org/abs/2502.14302" target="_blank" rel="noopener">arXiv</a>
-                        <a href="https://medhallu.github.io/" target="_blank" rel="noopener">website</a>
-                    </div>
+                <div class="pub-year-group">
+                    <h3 class="pub-year">2023</h3>
+                    <ol class="pub-list">
+                        <li class="pub" data-tags="efficient">
+                            <h4 class="pub-title"><a href="https://aclanthology.org/2023.acl-long.878/" target="_blank" rel="noopener">A Comparative Study on the Impact of Model Compression Techniques on Fairness in Language Models</a></h4>
+                            <p class="pub-authors">Krithika Ramesh, Arnav Chavan, <strong>Shrey Pandit</strong>, Sunayana Sitaram</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">ACL 2023</span>
+                                <a class="link-pill" href="https://aclanthology.org/2023.acl-long.878/" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="efficient">Efficient training</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="first">
+                            <h4 class="pub-title"><a href="https://ceur-ws.org/Vol-3492/paper3.pdf" target="_blank" rel="noopener">Can LLMs Solve Generative Visual Analogies?</a></h4>
+                            <p class="pub-authors"><strong>Shrey Pandit</strong>, Gautam Shroff, Lovekesh Vig, Ashwin Srinivasan</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">IARML Workshop @ IJCAI 2023</span>
+                                <a class="link-pill" href="https://ceur-ws.org/Vol-3492/paper3.pdf" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2410.03727" target="_blank" rel="noopener">FaithEval: Can Your Language Model Stay Faithful to Context, Even If &ldquo;The Moon Is Made of Marshmallows&rdquo;</a></div>
-                    <div class="pub-authors">Yifei Ming, Senthil Purushwalkam, <strong>Shrey Pandit</strong>, Zixuan Ke, Xuan-Phi Nguyen, Caiming Xiong, Shafiq Joty</div>
-                    <div class="pub-venue">ICLR 2025</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2410.03727" target="_blank" rel="noopener">arXiv</a>
-                    </div>
+                <div class="pub-year-group">
+                    <h3 class="pub-year">2022</h3>
+                    <ol class="pub-list">
+                        <li class="pub" data-tags="">
+                            <h4 class="pub-title"><a href="https://aclanthology.org/2022.acl-short.67/" target="_blank" rel="noopener">DMix: Adaptive Distance-Aware Interpolative Mixup</a></h4>
+                            <p class="pub-authors">Ramit Sawhney, Megh Thakkar, <strong>Shrey Pandit</strong>, Ritesh Soun, Di Jin, Diyi Yang, Lucie Flek</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">ACL 2022</span>
+                                <a class="link-pill" href="https://aclanthology.org/2022.acl-short.67/" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="">
+                            <h4 class="pub-title"><a href="https://aclanthology.org/2022.naacl-main.127/" target="_blank" rel="noopener">CIAug: Equipping Interpolative Augmentation with Curriculum Learning</a></h4>
+                            <p class="pub-authors">Ramit Sawhney, Ritesh Soun, <strong>Shrey Pandit</strong>, Megh Thakkar, Sarvagya Malaviya, Yuval Pinter</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">NAACL 2022</span>
+                                <a class="link-pill" href="https://aclanthology.org/2022.naacl-main.127/" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch: Towards Effective Reinforcement Learning for Autonomously Reasoning Single Agents</a></div>
-                    <div class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Revanth Gangi Reddy, Austin Xu, Silvio Savarese, Caiming Xiong, Shafiq Joty</div>
-                    <div class="pub-venue">Salesforce AI Research technical report</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">arXiv</a>
-                    </div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">Synthesizing Agentic Data for Web Agents with Progressive Difficulty Enhancement Mechanisms</a></div>
-                    <div class="pub-authors"><strong>Shrey Pandit</strong>, Xuan-Phi Nguyen, Yifei Ming, Austin Xu, Jiayu Wang, Caiming Xiong, Shafiq Joty</div>
-                    <div class="pub-venue">arXiv preprint</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">arXiv</a>
-                    </div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2505.17558" target="_blank" rel="noopener">Teaching with Lies: Curriculum DPO on Synthetic Negatives for Hallucination Detection</a></div>
-                    <div class="pub-authors"><strong>Shrey Pandit</strong>, Ashwin Vinod, Liu Leqi, Ying Ding</div>
-                    <div class="pub-venue">arXiv preprint</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2505.17558" target="_blank" rel="noopener">arXiv</a>
-                        <a href="https://teachingwithlies.github.io/" target="_blank" rel="noopener">website</a>
-                    </div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2506.03097" target="_blank" rel="noopener">EgoVLM: Policy Optimization for Egocentric Video Understanding</a></div>
-                    <div class="pub-authors">Ashwin Vinod, <strong>Shrey Pandit</strong>, Aditya Vavre, Linshen Liu</div>
-                    <div class="pub-venue">arXiv preprint</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2506.03097" target="_blank" rel="noopener">arXiv</a>
-                    </div>
-                </div>
-
-                <h3 class="pub-year">2024</h3>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2409.09916" target="_blank" rel="noopener">SFR-RAG: Towards Contextually Faithful LLMs</a></div>
-                    <div class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Senthil Purushwalkam, Austin Xu, Hailin Chen, Yifei Ming, Zixuan Ke, Silvio Savarese, Caiming Xiong, Shafiq Joty</div>
-                    <div class="pub-venue">Salesforce AI Research technical report</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2409.09916" target="_blank" rel="noopener">arXiv</a>
-                        <a href="https://blog.salesforceairesearch.com/sfr-rag/" target="_blank" rel="noopener">blog</a>
-                    </div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2407.06249" target="_blank" rel="noopener">CodeUpdateArena: Benchmarking Knowledge Editing on API Updates</a></div>
-                    <div class="pub-authors">Zeyu Leo Liu, <strong>Shrey Pandit</strong>, Xi Ye, Eunsol Choi, Greg Durrett</div>
-                    <div class="pub-venue">arXiv preprint</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2407.06249" target="_blank" rel="noopener">arXiv</a>
-                    </div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://aclanthology.org/2024.findings-naacl.114/" target="_blank" rel="noopener">AdaPT: A Set of Guidelines for Hyperbolic Multimodal Multilingual NLP</a></div>
-                    <div class="pub-authors">Ramit Sawhney, <strong>Shrey Pandit</strong>, Vishwa Shah, Megh Thakkar, Shafiq Joty</div>
-                    <div class="pub-venue">Findings of NAACL 2024</div>
-                    <div class="pub-links">
-                        <a href="https://aclanthology.org/2024.findings-naacl.114/" target="_blank" rel="noopener">paper</a>
-                    </div>
-                </div>
-
-                <h3 class="pub-year">2023</h3>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://aclanthology.org/2023.acl-long.878/" target="_blank" rel="noopener">A Comparative Study on the Impact of Model Compression Techniques on Fairness in Language Models</a></div>
-                    <div class="pub-authors">Krithika Ramesh, Arnav Chavan, <strong>Shrey Pandit</strong>, Sunayana Sitaram</div>
-                    <div class="pub-venue">ACL 2023</div>
-                    <div class="pub-links">
-                        <a href="https://aclanthology.org/2023.acl-long.878/" target="_blank" rel="noopener">paper</a>
-                    </div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://ceur-ws.org/Vol-3492/paper3.pdf" target="_blank" rel="noopener">Can LLMs Solve Generative Visual Analogies?</a></div>
-                    <div class="pub-authors"><strong>Shrey Pandit</strong>, Gautam Shroff, Lovekesh Vig, Ashwin Srinivasan</div>
-                    <div class="pub-venue">IARML Workshop @ IJCAI 2023</div>
-                    <div class="pub-links">
-                        <a href="https://ceur-ws.org/Vol-3492/paper3.pdf" target="_blank" rel="noopener">paper</a>
-                    </div>
-                </div>
-
-                <h3 class="pub-year">2022</h3>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://aclanthology.org/2022.acl-short.67/" target="_blank" rel="noopener">DMix: Adaptive Distance-Aware Interpolative Mixup</a></div>
-                    <div class="pub-authors">Ramit Sawhney, Megh Thakkar, <strong>Shrey Pandit</strong>, Ritesh Soun, Di Jin, Diyi Yang, Lucie Flek</div>
-                    <div class="pub-venue">ACL 2022</div>
-                    <div class="pub-links">
-                        <a href="https://aclanthology.org/2022.acl-short.67/" target="_blank" rel="noopener">paper</a>
-                    </div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://aclanthology.org/2022.naacl-main.127/" target="_blank" rel="noopener">CIAug: Equipping Interpolative Augmentation with Curriculum Learning</a></div>
-                    <div class="pub-authors">Ramit Sawhney, Ritesh Soun, <strong>Shrey Pandit</strong>, Megh Thakkar, Sarvagya Malaviya, Yuval Pinter</div>
-                    <div class="pub-venue">NAACL 2022</div>
-                    <div class="pub-links">
-                        <a href="https://aclanthology.org/2022.naacl-main.127/" target="_blank" rel="noopener">paper</a>
-                    </div>
-                </div>
-
-                <h3 class="pub-year">2020</h3>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://arxiv.org/abs/2007.10257" target="_blank" rel="noopener">An Autoencoder-Based Approach to Simulate Sports Games</a></div>
-                    <div class="pub-authors">Ashwin Vaswani, Rijul Ganguly, Het Shah, Sharan Ranjit S, <strong>Shrey Pandit</strong>, Samruddhi Bothara</div>
-                    <div class="pub-venue">MLSA Workshop @ ECML-PKDD 2020</div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2007.10257" target="_blank" rel="noopener">arXiv</a>
-                    </div>
+                <div class="pub-year-group">
+                    <h3 class="pub-year">2020</h3>
+                    <ol class="pub-list">
+                        <li class="pub" data-tags="">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2007.10257" target="_blank" rel="noopener">An Autoencoder-Based Approach to Simulate Sports Games</a></h4>
+                            <p class="pub-authors">Ashwin Vaswani, Rijul Ganguly, Het Shah, Sharan Ranjit S, <strong>Shrey Pandit</strong>, Samruddhi Bothara</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">MLSA Workshop @ ECML-PKDD 2020</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2007.10257" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
             </section>
-
             <section id="experience">
-                <h2>Experience</h2>
-
-                <div class="entry with-logo">
-                    <span class="logo-tile flush"><img src="images/salesforce.png" alt="" aria-hidden="true"></span>
-                    <div class="entry-main">
-                        <div class="entry-head">
-                            <h3>Salesforce AI Research, Palo Alto, CA</h3>
-                            <span class="entry-dates">May 2025 – present</span>
-                        </div>
-                        <p class="entry-role">Research Scientist</p>
-                        <ul>
-                            <li>Research on reasoning and reliability in LLMs: step-level verification of mathematical reasoning (Hard2Verify, ACL 2026), autonomous deep-research agents (SFR-DeepResearch), and agentic data synthesis for web agents.</li>
-                            <li>Work on efficient large-scale training and inference of mixture-of-experts models (Least-Loaded Expert Parallelism, ICML 2026; Mixture-of-Parallelisms).</li>
-                            <li>Presented &ldquo;<a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">How to Build Flexible Deep Research Agents</a>&rdquo; at Dreamforce 2025, and named on U.S. Patent Application 19/043,190, &ldquo;Systems and Methods for Building Artificial Intelligence Agents.&rdquo;</li>
-                        </ul>
-                    </div>
+                <div class="section-head">
+                    <h2>Experience</h2>
                 </div>
-
-                <div class="entry with-logo">
-                    <span class="logo-tile"><img src="images/UTLogo.png" alt="" aria-hidden="true"></span>
-                    <div class="entry-main">
-                        <div class="entry-head">
-                            <h3><a href="https://aihealth.ischool.utexas.edu/" target="_blank" rel="noopener">AI Health Lab</a>, University of Texas at Austin</h3>
-                            <span class="entry-dates">Aug 2023 – May 2025</span>
+                <ol class="exp-list">
+                    <li class="exp-item">
+                        <span class="logo-tile flush"><img src="images/logos/salesforce.png" alt="" width="48" height="48"></span>
+                        <div>
+                            <div class="exp-head">
+                                <h3>Salesforce AI Research, Palo Alto, CA</h3>
+                                <span class="dates">May 2025 – present</span>
+                            </div>
+                            <p class="exp-role">Research Scientist</p>
+                            <ul>
+                                <li>Research on reasoning and reliability in LLMs: step-level verification of mathematical reasoning (Hard2Verify, ACL 2026), autonomous deep-research agents (SFR-DeepResearch), and agentic data synthesis for web agents.</li>
+                                <li>Work on efficient large-scale training and inference of mixture-of-experts models (Least-Loaded Expert Parallelism, ICML 2026; Mixture-of-Parallelisms).</li>
+                                <li>Presented &ldquo;<a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">How to Build Flexible Deep Research Agents</a>&rdquo; at Dreamforce 2025, and named on U.S. Patent Application 19/043,190, &ldquo;Systems and Methods for Building Artificial Intelligence Agents.&rdquo;</li>
+                            </ul>
                         </div>
-                        <p class="entry-role">Graduate Researcher &middot; advised by Dr. Ying Ding and Dr. Greg Durrett</p>
-                        <ul>
-                            <li>Introduced MedHallu (EMNLP 2025), the first benchmark designed specifically for detecting medical hallucinations in LLMs, built on 10,000 curated question–answer pairs with stratified difficulty levels.</li>
-                            <li>Showed that hallucination detection remains difficult for semantically subtle cases, and that domain knowledge and an explicit &ldquo;not sure&rdquo; option substantially improve detection.</li>
-                            <li>Developed <a href="https://teachingwithlies.github.io/" target="_blank" rel="noopener">Teaching with Lies</a>, which trains hallucination detectors on synthetic negative examples using curriculum direct preference optimization.</li>
-                            <li>With Dr. Greg Durrett, worked on efficient debugging of LLM-generated programs using feedback and error traces, and co-developed CodeUpdateArena, a benchmark for knowledge editing in code LLMs under synthetic API updates.</li>
-                        </ul>
-                    </div>
-                </div>
+                    </li>
 
-                <div class="entry with-logo">
-                    <span class="logo-tile flush"><img src="images/salesforce.png" alt="" aria-hidden="true"></span>
-                    <div class="entry-main">
-                        <div class="entry-head">
-                            <h3>Salesforce AI Research, Palo Alto, CA</h3>
-                            <span class="entry-dates">Jun 2024 – Aug 2024</span>
+                    <li class="exp-item">
+                        <span class="logo-tile"><img src="images/logos/ut-austin.png" alt="" width="48" height="48"></span>
+                        <div>
+                            <div class="exp-head">
+                                <h3><a href="https://aihealth.ischool.utexas.edu/" target="_blank" rel="noopener">AI Health Lab</a>, University of Texas at Austin</h3>
+                                <span class="dates">Aug 2023 – May 2025</span>
+                            </div>
+                            <p class="exp-role">Graduate Researcher &middot; advised by Dr. Ying Ding and Dr. Greg Durrett</p>
+                            <ul>
+                                <li>Introduced MedHallu (EMNLP 2025), the first benchmark designed specifically for detecting medical hallucinations in LLMs, built on 10,000 curated question–answer pairs with stratified difficulty levels.</li>
+                                <li>Showed that hallucination detection remains difficult for semantically subtle cases, and that domain knowledge and an explicit &ldquo;not sure&rdquo; option substantially improve detection.</li>
+                                <li>Developed <a href="https://teachingwithlies.github.io/" target="_blank" rel="noopener">Teaching with Lies</a>, which trains hallucination detectors on synthetic negative examples using curriculum direct preference optimization.</li>
+                                <li>With Dr. Greg Durrett, worked on efficient debugging of LLM-generated programs using feedback and error traces, and co-developed CodeUpdateArena, a benchmark for knowledge editing in code LLMs under synthetic API updates.</li>
+                            </ul>
                         </div>
-                        <p class="entry-role">Research Intern</p>
-                        <ul>
-                            <li>Worked with Dr. Shafiq Joty on SFR-RAG, a 9B retrieval-augmented LLM that outperformed models 10&times; its size on RAG benchmarks at the time of release.</li>
-                            <li>Curated a faithfulness-focused evaluation set that tests whether a model stays grounded in the context it is given, later released as part of FaithEval (ICLR 2025).</li>
-                            <li>Developed a &ldquo;thought / observation&rdquo; strategy for SFR-RAG that significantly improved multi-hop question answering.</li>
-                        </ul>
-                    </div>
-                </div>
+                    </li>
 
-                <div class="entry with-logo">
-                    <span class="logo-tile"><img src="images/microsoft.png" alt="" aria-hidden="true"></span>
-                    <div class="entry-main">
-                        <div class="entry-head">
-                            <h3>Microsoft Research, Bengaluru, India</h3>
-                            <span class="entry-dates">Jul 2022 – Jan 2023</span>
+                    <li class="exp-item">
+                        <span class="logo-tile flush"><img src="images/logos/salesforce.png" alt="" width="48" height="48"></span>
+                        <div>
+                            <div class="exp-head">
+                                <h3>Salesforce AI Research, Palo Alto, CA</h3>
+                                <span class="dates">Jun 2024 – Aug 2024</span>
+                            </div>
+                            <p class="exp-role">Research Intern</p>
+                            <ul>
+                                <li>Worked with Dr. Shafiq Joty on SFR-RAG, a 9B retrieval-augmented LLM that outperformed models 10&times; its size on RAG benchmarks at the time of release.</li>
+                                <li>Curated a faithfulness-focused evaluation set that tests whether a model stays grounded in the context it is given, later released as part of FaithEval (ICLR 2025).</li>
+                                <li>Developed a &ldquo;thought / observation&rdquo; strategy for SFR-RAG that significantly improved multi-hop question answering.</li>
+                            </ul>
                         </div>
-                        <p class="entry-role">Research Intern</p>
-                        <ul>
-                            <li>Worked with Dr. Sunayana Sitaram on compressing large language models with adapters, balancing computational efficiency against bias.</li>
-                            <li>Evaluated the zero-shot performance of compressed massive multilingual models, and deployed compressed variants for downstream use.</li>
-                            <li>Studied the effect of compression on fairness with both intrinsic and extrinsic measures (ACL 2023).</li>
-                        </ul>
-                    </div>
-                </div>
+                    </li>
 
-                <div class="entry with-logo">
-                    <span class="logo-tile"><img src="images/gsoc.png" alt="" aria-hidden="true"></span>
-                    <div class="entry-main">
-                        <div class="entry-head">
-                            <h3>Google Summer of Code, Red Hen Lab</h3>
-                            <span class="entry-dates">Jun 2022 – Sep 2022</span>
+                    <li class="exp-item">
+                        <span class="logo-tile"><img src="images/logos/microsoft.png" alt="" width="48" height="48"></span>
+                        <div>
+                            <div class="exp-head">
+                                <h3>Microsoft Research, Bengaluru, India</h3>
+                                <span class="dates">Jul 2022 – Jan 2023</span>
+                            </div>
+                            <p class="exp-role">Research Intern</p>
+                            <ul>
+                                <li>Worked with Dr. Sunayana Sitaram on compressing large language models with adapters, balancing computational efficiency against bias.</li>
+                                <li>Evaluated the zero-shot performance of compressed massive multilingual models, and deployed compressed variants for downstream use.</li>
+                                <li>Studied the effect of compression on fairness with both intrinsic and extrinsic measures (ACL 2023).</li>
+                            </ul>
                         </div>
-                        <p class="entry-role">Contributor</p>
-                        <ul>
-                            <li>Built an end-to-end multimodal vision transformer to detect hand gestures co-occurring with time expressions in TV news, supporting accessible captioning.</li>
-                            <li>Framed the task as classification of body-keypoint trajectories, as part of Red Hen Lab&rsquo;s work on multimodal analysis of TV news.</li>
-                            <li>Wrote up the approach and results in a <a href="https://shreypandit.medium.com/gsoc-2022-red-hen-lab-f01b40d99f4c" target="_blank" rel="noopener">blog post</a>.</li>
-                        </ul>
-                    </div>
-                </div>
+                    </li>
 
-                <div class="entry with-logo">
-                    <span class="logo-tile monogram" aria-hidden="true">P</span>
-                    <div class="entry-main">
-                        <div class="entry-head">
-                            <h3>Princeton NLP</h3>
-                            <span class="entry-dates">Jun 2021 – May 2022</span>
+                    <li class="exp-item">
+                        <span class="logo-tile"><img src="images/logos/gsoc.png" alt="" width="48" height="48"></span>
+                        <div>
+                            <div class="exp-head">
+                                <h3>Google Summer of Code, Red Hen Lab</h3>
+                                <span class="dates">Jun 2022 – Sep 2022</span>
+                            </div>
+                            <p class="exp-role">Contributor</p>
+                            <ul>
+                                <li>Built an end-to-end multimodal vision transformer to detect hand gestures co-occurring with time expressions in TV news, supporting accessible captioning.</li>
+                                <li>Framed the task as classification of body-keypoint trajectories, as part of Red Hen Lab&rsquo;s work on multimodal analysis of TV news.</li>
+                                <li>Wrote up the approach and results in a <a href="https://shreypandit.medium.com/gsoc-2022-red-hen-lab-f01b40d99f4c" target="_blank" rel="noopener">blog post</a>.</li>
+                            </ul>
                         </div>
-                        <p class="entry-role">Research Collaborator</p>
-                        <ul>
-                            <li>Worked with Ameet Deshpande and Karthik Narasimhan on interpolative data augmentation (MixUp) for low-resource multilingual NLP.</li>
-                            <li>Studied whether interpolating between training examples improves transformer models on languages with little labeled data.</li>
-                        </ul>
-                    </div>
-                </div>
+                    </li>
+
+                    <li class="exp-item">
+                        <span class="logo-tile monogram" aria-hidden="true">P</span>
+                        <div>
+                            <div class="exp-head">
+                                <h3>Princeton NLP</h3>
+                                <span class="dates">Jun 2021 – May 2022</span>
+                            </div>
+                            <p class="exp-role">Research Collaborator</p>
+                            <ul>
+                                <li>Worked with Ameet Deshpande and Karthik Narasimhan on interpolative data augmentation (MixUp) for low-resource multilingual NLP.</li>
+                                <li>Studied whether interpolating between training examples improves transformer models on languages with little labeled data.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
             </section>
 
         </main>
-
-        <footer>
-            <p>&copy; 2026 Shrey Pandit &middot; Last updated August 2026</p>
-        </footer>
         </div>
     </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Shrey Pandit &middot; Last updated September 2026</p>
+        <div class="footer-links">
+            <a href="#">Back to top &uarr;</a>
+        </div>
+    </footer>
 </body>
 </html>

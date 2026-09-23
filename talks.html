@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-T1M927WNSS"></script>
@@ -11,95 +11,143 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Invited talks and presentations by Shrey Pandit.">
     <title>Talks — Shrey Pandit</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+    <meta name="description" content="Invited talks and presentations by Shrey Pandit.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Talks — Shrey Pandit">
+    <meta property="og:description" content="Invited talks and presentations by Shrey Pandit.">
+    <meta property="og:url" content="https://shreypandit.github.io/talks.html">
+    <meta property="og:image" content="https://shreypandit.github.io/images/Profile.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#101215" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.className = d.className.replace("no-js", "js");
+            try { var t = localStorage.getItem("theme"); if (t) d.dataset.theme = t; } catch (e) {}
+        })();
+    </script>
+    <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/site.js" defer></script>
 </head>
 <body>
-    <nav class="site-nav">
-        <div class="container">
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+        <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-nav">
+        <nav class="nav-inner" aria-label="Main">
             <a class="brand" href="index.html">Shrey Pandit</a>
-            <ul>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#research">Research</a></li>
                 <li><a href="index.html#education">Education</a></li>
                 <li><a href="index.html#news">News</a></li>
                 <li><a href="index.html#publications">Publications</a></li>
                 <li><a href="index.html#experience">Experience</a></li>
                 <li><a href="teaching.html">Teaching</a></li>
-                <li><a href="talks.html" class="active">Talks</a></li>
+                <li><a href="talks.html" aria-current="page">Talks</a></li>
             </ul>
-        </div>
-    </nav>
-
-    <div class="container">
-        <header class="page-header">
-            <div class="identity">
-                <h1>Talks &amp; Presentations</h1>
-                <p class="role">Invited talks, conference sessions, and reading-group presentations.</p>
+            <div class="nav-actions">
+                <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark theme">
+                    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                </button>
+                <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+                    <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+                </button>
             </div>
+        </nav>
+    </header>
+
+    <main id="main" class="page">
+        <header class="page-header">
+            <h1>Talks &amp; Presentations</h1>
+            <p class="intro">Invited talks, conference sessions, and reading-group presentations.</p>
         </header>
 
-        <main>
-            <section id="talks">
+        <section id="invited">
+            <div class="section-head">
                 <h2>Invited Talks</h2>
-
-                <div class="talk">
-                    <div class="talk-title">How to Build Flexible Deep Research Agents</div>
-                    <div class="talk-meta">Dreamforce 2025, San Francisco, October 2025</div>
-                    <div class="talk-links">
-                        <a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">video</a>
-                    </div>
+            </div>
+            <article class="talk-feature">
+                <a class="talk-thumb" href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener" aria-label="Watch “How to Build Flexible Deep Research Agents” on YouTube">
+                    <img src="https://i.ytimg.com/vi/xrQNA9iFypc/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
+                    <span class="play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span>
+                </a>
+                <div class="talk-feature-body">
+                    <span><span class="venue peer">Dreamforce 2025</span></span>
+                    <h3>How to Build Flexible Deep Research Agents</h3>
+                    <p class="talk-meta">San Francisco &middot; October 2025</p>
+                    <a class="btn" href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">Watch the video<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
+            </article>
+        </section>
 
+        <section id="reading-groups">
+            <div class="section-head">
                 <h2>Reading Groups &amp; Seminars</h2>
-
-                <div class="talk">
-                    <div class="talk-title">&ldquo;Moshi: A Speech-Text Foundation Model for Real-Time Dialogue&rdquo; (Kyutai Labs)</div>
-                    <div class="talk-meta">Speech Processing Group, UT Austin, December 2024</div>
-                    <div class="talk-links">
-                        <a href="presentations/Moshi.pdf" target="_blank">slides</a>
+            </div>
+            <ol class="talk-list">
+                <li class="talk">
+                    <span class="dates">Dec 2024</span>
+                    <div>
+                        <p class="talk-title">&ldquo;Moshi: A Speech-Text Foundation Model for Real-Time Dialogue&rdquo; <span class="talk-source">(Kyutai Labs)</span></p>
+                        <p class="talk-meta">Speech Processing Group, UT Austin</p>
+                        <a class="link-pill" href="presentations/Moshi.pdf" target="_blank">Slides<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
                     </div>
-                </div>
-
-                <div class="talk">
-                    <div class="talk-title">&ldquo;Detecting Hallucinations in Large Language Models Using Semantic Entropy&rdquo; (Farquhar et&nbsp;al., Nature 2024)</div>
-                    <div class="talk-meta">AI Health Reading Group, UT Austin, October 2024</div>
-                    <div class="talk-links">
-                        <a href="presentations/Semantic_Uncertainty.pdf" target="_blank">slides</a>
+                </li>
+                <li class="talk">
+                    <span class="dates">Oct 2024</span>
+                    <div>
+                        <p class="talk-title">&ldquo;Detecting Hallucinations in Large Language Models Using Semantic Entropy&rdquo; <span class="talk-source">(Farquhar et&nbsp;al., Nature 2024)</span></p>
+                        <p class="talk-meta">AI Health Reading Group, UT Austin</p>
+                        <a class="link-pill" href="presentations/Semantic_Uncertainty.pdf" target="_blank">Slides<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
                     </div>
-                </div>
-
-                <div class="talk">
-                    <div class="talk-title">&ldquo;Is Self-Repair a Silver Bullet for Code Generation?&rdquo; (Olausson et&nbsp;al., ICLR 2024)</div>
-                    <div class="talk-meta">TAUR Lab, UT Austin, May 2024</div>
-                    <div class="talk-links">
-                        <a href="presentations/self_repair.pdf" target="_blank">slides</a>
+                </li>
+                <li class="talk">
+                    <span class="dates">May 2024</span>
+                    <div>
+                        <p class="talk-title">&ldquo;Is Self-Repair a Silver Bullet for Code Generation?&rdquo; <span class="talk-source">(Olausson et&nbsp;al., ICLR 2024)</span></p>
+                        <p class="talk-meta">TAUR Lab, UT Austin</p>
+                        <a class="link-pill" href="presentations/self_repair.pdf" target="_blank">Slides<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
                     </div>
-                </div>
-
-                <div class="talk">
-                    <div class="talk-title">Knowledge Distillation</div>
-                    <div class="talk-meta">Microsoft Research Reading Group, August 2022</div>
-                    <div class="talk-links">
-                        <a href="presentations/Knowledge_distillation.pdf" target="_blank">slides</a>
+                </li>
+                <li class="talk">
+                    <span class="dates">Aug 2022</span>
+                    <div>
+                        <p class="talk-title">Knowledge Distillation</p>
+                        <p class="talk-meta">Microsoft Research Reading Group</p>
+                        <a class="link-pill" href="presentations/Knowledge_distillation.pdf" target="_blank">Slides<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
                     </div>
-                </div>
-
-                <div class="talk">
-                    <div class="talk-title">&ldquo;Convolutional Networks with Adaptive Inference Graphs&rdquo; (Veit &amp; Belongie, ECCV 2018)</div>
-                    <div class="talk-meta">SAiDL Reading Group, BITS Goa, January 2021</div>
-                    <div class="talk-links">
-                        <a href="https://www.youtube.com/watch?v=vsr2O_0eSQk" target="_blank" rel="noopener">video</a>
+                </li>
+                <li class="talk">
+                    <span class="dates">Jan 2021</span>
+                    <div>
+                        <p class="talk-title">&ldquo;Convolutional Networks with Adaptive Inference Graphs&rdquo; <span class="talk-source">(Veit &amp; Belongie, ECCV 2018)</span></p>
+                        <p class="talk-meta">SAiDL Reading Group, BITS Goa</p>
+                        <a class="link-pill" href="https://www.youtube.com/watch?v=vsr2O_0eSQk" target="_blank" rel="noopener">Video<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
                     </div>
-                </div>
-            </section>
-        </main>
+                </li>
+            </ol>
+        </section>
+    </main>
 
-        <footer>
-            <p>&copy; 2026 Shrey Pandit &middot; Last updated August 2026</p>
-        </footer>
-    </div>
+    <footer class="site-footer">
+        <p>&copy; 2026 Shrey Pandit &middot; Last updated September 2026</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="#">Back to top &uarr;</a>
+        </div>
+    </footer>
 </body>
 </html>
