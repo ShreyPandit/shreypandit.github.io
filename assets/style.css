@@ -522,6 +522,10 @@ main section {
     background: color-mix(in srgb, var(--surface) 70%, var(--accent-soft));
 }
 
+.feature.wide {
+    grid-column: 1 / -1;
+}
+
 .feature-meta {
     display: flex;
     align-items: center;

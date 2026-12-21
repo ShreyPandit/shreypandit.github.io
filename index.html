@@ -96,7 +96,9 @@
             <section id="about" class="bio" aria-label="About">
                 <p class="lede">I am a Research Scientist at Salesforce AI Research in Palo Alto, where I work with <a href="https://raihanjoty.github.io/" target="_blank" rel="noopener">Dr.&nbsp;Shafiq Joty</a>. Language models now produce fluent answers faster than anyone can check them, so most of my work is on verification: judging a model&rsquo;s reasoning step by step rather than taking its conclusions on trust.</p>
 
-                <p><a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, our ACL 2026 paper, asks whether verifiers can find the faulty step in a solution to an open-ended mathematics problem instead of only grading its final answer. <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch</a> uses reinforcement learning to train a single agent that reasons and searches on its own, and a related project <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">synthesizes training data for web agents</a> of progressively increasing difficulty. A second thread makes mixture-of-experts models cheaper to train, most recently in <a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> at ICML 2026.</p>
+                <p>My current project is <a href="https://sfr-autornd.github.io/" target="_blank" rel="noopener">SFR-AutoR&amp;D</a>: agents that take a research goal, come up with a method, run controlled experiments, and keep a change only when the measurements support it. <a href="https://arxiv.org/abs/2612.21234" target="_blank" rel="noopener">PreMortem</a> asks whether a model can tell which code changes will pay off before any of them are run, and a study of <a href="https://arxiv.org/abs/2612.31265" target="_blank" rel="noopener">decentralized agent swarms</a> looks at when several coding agents working together do better than one.</p>
+
+                <p><a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, our ACL 2026 paper, asks whether verifiers can find the faulty step in a solution to an open-ended mathematics problem instead of only grading its final answer. <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch</a> uses reinforcement learning to train a single agent that reasons and searches on its own, and a related project <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">synthesizes training data for web agents</a> of progressively increasing difficulty. A second thread makes mixture-of-experts models cheaper to train, from <a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> at ICML 2026 to <a href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener">Flattening Every Memory Peak</a> at ICLR 2027.</p>
 
                 <p>I started out at BITS Pilani, Goa Campus, where I studied computer science and led the <a href="https://www.saidl.in/home" target="_blank" rel="noopener">Society for Artificial Intelligence and Deep Learning</a>. From 2021 I worked with <a href="https://ameet-1997.github.io/" target="_blank" rel="noopener">Ameet Deshpande</a> and <a href="https://karthikncode.github.io/" target="_blank" rel="noopener">Karthik Narasimhan</a> at Princeton NLP on data augmentation for low-resource languages, and the next summer built a gesture detector for TV news at Red Hen Lab through Google Summer of Code. My undergraduate thesis, at Microsoft Research India with <a href="https://www.microsoft.com/en-us/research/people/susitara/" target="_blank" rel="noopener">Dr.&nbsp;Sunayana Sitaram</a>, measured what compressing a multilingual model costs in fairness; that work became an ACL 2023 paper.</p>
 
@@ -108,6 +110,24 @@
                     <h2>Selected research</h2>
                 </div>
                 <div class="feature-grid">
+                    <a class="feature wide" href="https://sfr-autornd.github.io/" target="_blank" rel="noopener">
+                        <span class="feature-meta"><span class="topic" data-topic="agents">Agents</span><span class="venue">Current project</span></span>
+                        <h3>SFR-AutoR&amp;D</h3>
+                        <p>Agents that take a research goal, come up with a method, run controlled experiments, and keep only what the evidence supports. AutoR&amp;D-Engineer improves real codebases such as pandas, USearch, and hnswlib; TrainForge searches for better ways to train models.</p>
+                        <span class="feature-cta">Visit the project site<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
+                    <a class="feature" href="https://arxiv.org/abs/2612.21234" target="_blank" rel="noopener">
+                        <span class="feature-meta"><span class="topic" data-topic="agents">Agents</span><span class="venue">arXiv preprint</span></span>
+                        <h3>PreMortem</h3>
+                        <p>Can a model tell which code changes will pay off before anyone runs them? Twelve LLM judges, tested on 448 changes proposed and measured by agents.</p>
+                        <span class="feature-cta">Read the paper<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
+                    <a class="feature" href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener">
+                        <span class="feature-meta"><span class="topic" data-topic="efficient">Efficiency</span><span class="venue peer">ICLR 2027</span></span>
+                        <h3>Flattening Every Memory Peak</h3>
+                        <p>Four streaming operators that remove the memory spikes in long-context mixture-of-experts training, reaching 1M-token context on models up to 667B parameters.</p>
+                        <span class="feature-cta">Read the paper<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
                     <a class="feature" href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">
                         <span class="feature-meta"><span class="topic" data-topic="verify">Verification</span><span class="venue peer">ACL 2026</span></span>
                         <h3>Hard2Verify</h3>
@@ -164,16 +184,20 @@
                     <h2>News</h2>
                 </div>
                 <ol class="timeline recent">
+                    <li><time datetime="2026-12">Dec 2026</time><p class="tl-body">Three papers accepted at ICLR 2027: <a href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener">Flattening Every Memory Peak</a>, <a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value</a>, and a third that will be public soon.</p></li>
+                    <li><time datetime="2026-12">Dec 2026</time><p class="tl-body">Two new preprints: <a href="https://arxiv.org/abs/2612.21234" target="_blank" rel="noopener">PreMortem</a>, on predicting whether an agent&rsquo;s code change will pay off before running it, and <a href="https://arxiv.org/abs/2612.31265" target="_blank" rel="noopener">Decentralized Agent Swarms</a>, on how coding agents communicate and coordinate.</p></li>
+                    <li><time datetime="2026-09">Sep 2026</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener">Flattening Every Memory Peak</a> — training mixture-of-experts models at 1M-token context.</p></li>
+                    <li><time datetime="2026-08">Aug 2026</time><p class="tl-body">The <a href="https://sfr-autornd.github.io/" target="_blank" rel="noopener">SFR-AutoR&amp;D</a> project site is live — agents for autonomous research and development.</p></li>
                     <li><time datetime="2026-08">Aug 2026</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value</a> — token-credit checks for on-policy self-distillation.</p></li>
                     <li><time datetime="2026-07">Jul 2026</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2607.01844" target="_blank" rel="noopener">Mixture-of-Parallelisms</a> — a memory-efficient training stack for trillion-parameter MoE models.</p></li>
-                    <li><time datetime="2026-07">Jul 2026</time><p class="tl-body"><a href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">Hard2Verify</a> appears at ACL 2026 as a main-conference long paper.</p></li>
-                    <li><time datetime="2026-05">May 2026</time><p class="tl-body"><a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> is accepted at ICML 2026.</p></li>
-                    <li><time datetime="2025-10">Oct 2025</time><p class="tl-body">Two new preprints: <a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, a step-level verification benchmark for frontier math, and <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">Synthesizing Agentic Data for Web Agents</a>.</p></li>
-                    <li><time datetime="2025-10">Oct 2025</time><p class="tl-body">Spoke at Dreamforce 2025: &ldquo;<a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">How to Build Flexible Deep Research Agents</a>&rdquo; — recording on YouTube.</p></li>
                 </ol>
                 <details class="more-news">
-                    <summary><span class="label-more">Show 16 earlier updates</span><span class="label-less">Show fewer</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <summary><span class="label-more">Show 20 earlier updates</span><span class="label-less">Show fewer</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                     <ol class="timeline">
+                        <li><time datetime="2026-07">Jul 2026</time><p class="tl-body"><a href="https://aclanthology.org/2026.acl-long.1031/" target="_blank" rel="noopener">Hard2Verify</a> appears at ACL 2026 as a main-conference long paper.</p></li>
+                        <li><time datetime="2026-05">May 2026</time><p class="tl-body"><a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> is accepted at ICML 2026.</p></li>
+                        <li><time datetime="2025-10">Oct 2025</time><p class="tl-body">Two new preprints: <a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, a step-level verification benchmark for frontier math, and <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">Synthesizing Agentic Data for Web Agents</a>.</p></li>
+                        <li><time datetime="2025-10">Oct 2025</time><p class="tl-body">Spoke at Dreamforce 2025: &ldquo;<a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">How to Build Flexible Deep Research Agents</a>&rdquo; — recording on YouTube.</p></li>
                         <li><time datetime="2025-09">Sep 2025</time><p class="tl-body">New technical report: <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch</a> — reinforcement learning for autonomously reasoning single agents.</p></li>
                         <li><time datetime="2025-08">Aug 2025</time><p class="tl-body"><a href="https://aclanthology.org/2025.emnlp-main.143/" target="_blank" rel="noopener">MedHallu</a> is accepted at EMNLP 2025 (main conference).</p></li>
                         <li><time datetime="2025-06">Jun 2025</time><p class="tl-body">New preprint: <a href="https://arxiv.org/abs/2506.03097" target="_blank" rel="noopener">EgoVLM</a> — policy optimization for egocentric video understanding.</p></li>
@@ -208,7 +232,30 @@
                         <button class="chip" type="button" data-filter="agents" aria-pressed="false"><span class="topic-dot" data-topic="agents"></span>Agents &amp; RL</button>
                         <button class="chip" type="button" data-filter="efficient" aria-pressed="false"><span class="topic-dot" data-topic="efficient"></span>Efficient training</button>
                     </div>
-                    <span class="pub-count" aria-live="polite">19 entries</span>
+                    <span class="pub-count" aria-live="polite">22 entries</span>
+                </div>
+                <div class="pub-year-group">
+                    <h3 class="pub-year">2027</h3>
+                    <ol class="pub-list">
+                        <li class="pub" data-tags="selected first efficient">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener">Flattening Every Memory Peak in Long-Context Mixture-of-Experts Training</a></h4>
+                            <p class="pub-authors"><strong>Shrey Pandit</strong>, Xuan-Phi Nguyen, Yiran Zhao, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">ICLR 2027</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="efficient">Efficient training</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="agents">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation</a></h4>
+                            <p class="pub-authors">Xuan-Phi Nguyen, Zeyu Leo Liu, Yang Li, <strong>Shrey Pandit</strong>, Yiran Zhao, Anurag Koul, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue peer">ICLR 2027</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="agents">Agents &amp; RL</span>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
                 <div class="pub-year-group">
                     <h3 class="pub-year">2026</h3>
@@ -235,11 +282,20 @@
                             </div>
                         </li>
                         <li class="pub" data-tags="agents">
-                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">Privileged Likelihood Is Not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation</a></h4>
-                            <p class="pub-authors">Xuan-Phi Nguyen, <strong>Shrey Pandit</strong>, Yiran Zhao, Anurag Koul, Zeyu Liu, Shafiq Joty</p>
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2612.31265" target="_blank" rel="noopener">Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</a></h4>
+                            <p class="pub-authors">Haizhou Shi, Srijan Bansal, Zeyu Liu, <strong>Shrey Pandit</strong>, Yiran Zhao, Yang Li, Jiayu Wang, Shafiq Joty, Semih Yavuz</p>
                             <div class="pub-meta">
                                 <span class="venue">arXiv preprint</span>
-                                <a class="link-pill" href="https://arxiv.org/abs/2608.09263" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <a class="link-pill" href="https://arxiv.org/abs/2612.31265" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                                <span class="topic" data-topic="agents">Agents &amp; RL</span>
+                            </div>
+                        </li>
+                        <li class="pub" data-tags="selected first agents">
+                            <h4 class="pub-title"><a href="https://arxiv.org/abs/2612.21234" target="_blank" rel="noopener">PreMortem: Predicting the Payoff of Agentic Code Changes</a></h4>
+                            <p class="pub-authors"><strong>Shrey Pandit</strong>, Yang Li, Yiran Zhao, Jiayu Wang, Shafiq Joty</p>
+                            <div class="pub-meta">
+                                <span class="venue">arXiv preprint</span>
+                                <a class="link-pill" href="https://arxiv.org/abs/2612.21234" target="_blank" rel="noopener">arXiv<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
                                 <span class="topic" data-topic="agents">Agents &amp; RL</span>
                             </div>
                         </li>
@@ -426,8 +482,10 @@
                             </div>
                             <p class="exp-role">Research Scientist</p>
                             <ul>
+                                <li>Building <a href="https://sfr-autornd.github.io/" target="_blank" rel="noopener">SFR-AutoR&amp;D</a>, agents for autonomous research and development: AutoR&amp;D-Engineer, which finds and verifies improvements in codebases such as pandas, USearch, and hnswlib, and TrainForge, which searches for better model-training methods.</li>
+                                <li>Study what coding agents can predict and how they coordinate: whether LLM judges can foresee the payoff of a code change (PreMortem), and when swarms of agents outperform a single one (Decentralized Agent Swarms).</li>
                                 <li>Research on reasoning and reliability in LLMs: step-level verification of mathematical reasoning (Hard2Verify, ACL 2026), autonomous deep-research agents (SFR-DeepResearch), and agentic data synthesis for web agents.</li>
-                                <li>Work on efficient large-scale training and inference of mixture-of-experts models (Least-Loaded Expert Parallelism, ICML 2026; Mixture-of-Parallelisms).</li>
+                                <li>Work on efficient large-scale training and inference of mixture-of-experts models (Least-Loaded Expert Parallelism, ICML 2026; Flattening Every Memory Peak, ICLR 2027; Mixture-of-Parallelisms).</li>
                                 <li>Presented &ldquo;<a href="https://www.youtube.com/watch?v=xrQNA9iFypc" target="_blank" rel="noopener">How to Build Flexible Deep Research Agents</a>&rdquo; at Dreamforce 2025, and named on U.S. Patent Application 19/043,190, &ldquo;Systems and Methods for Building Artificial Intelligence Agents.&rdquo;</li>
                             </ul>
                         </div>
@@ -520,7 +578,7 @@
     </div>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Shrey Pandit &middot; Last updated September 2026</p>
+        <p>&copy; 2026 Shrey Pandit &middot; Last updated December 2026</p>
         <div class="footer-links">
             <a href="#">Back to top &uarr;</a>
         </div>
