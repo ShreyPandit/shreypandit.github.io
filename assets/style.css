@@ -492,7 +492,8 @@ main section {
     color: var(--text);
 }
 
-.bio p {
+.bio p,
+.prose p {
     max-width: 44rem;
     color: var(--text-soft);
 }
@@ -524,6 +525,65 @@ main section {
 
 .feature.wide {
     grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: 1.9rem;
+}
+
+.feature.wide > * {
+    grid-column: 1;
+}
+
+.feature.wide h3 {
+    font-size: 1.85rem;
+}
+
+.feature.wide p {
+    font-size: 1rem;
+}
+
+/* Figures bleed to the card edge, cancelling the card's own padding. */
+.fig {
+    display: block;
+    margin: -1.35rem -1.4rem 1.15rem;
+    border-bottom: 1px solid var(--rule);
+    border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+    background: var(--surface-2);
+    overflow: hidden;
+}
+
+.fig svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.feature.wide .fig {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    display: grid;
+    align-items: center;
+    margin: -1.35rem -1.4rem -1.2rem 0;
+    border-bottom: 0;
+    border-left: 1px solid var(--rule);
+    border-radius: 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0;
+}
+
+.f-line {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.f-lab {
+    font-family: var(--sans);
+    font-size: 10.5px;
+    fill: var(--muted);
+}
+
+.prose {
+    margin-bottom: 1.75rem;
 }
 
 .feature-meta {
@@ -1239,6 +1299,19 @@ main section {
     .layout {
         grid-template-columns: 220px minmax(0, 1fr);
         gap: 3rem;
+    }
+}
+
+@media (max-width: 1000px) {
+    .feature.wide {
+        display: flex;
+    }
+
+    .feature.wide .fig {
+        margin: -1.35rem -1.4rem 1.15rem;
+        border-left: 0;
+        border-bottom: 1px solid var(--rule);
+        border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
     }
 }
 
