@@ -33,6 +33,7 @@
     <link rel="preload" href="assets/fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/style.css">
     <script src="assets/site.js" defer></script>
+    <script src="assets/lab.js" defer></script>
 </head>
 <body>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
@@ -96,9 +97,32 @@
             <section id="about" class="bio" aria-label="About">
                 <p class="lede">I am a Research Scientist at Salesforce AI Research in Palo Alto, where I work with <a href="https://raihanjoty.github.io/" target="_blank" rel="noopener">Dr.&nbsp;Shafiq Joty</a>. Language models now produce fluent answers faster than anyone can check them, so most of my work is on verification: judging a model&rsquo;s reasoning step by step rather than taking its conclusions on trust.</p>
 
-                <p>My current project is <a href="https://sfr-autornd.github.io/" target="_blank" rel="noopener">SFR-AutoR&amp;D</a>: agents that take a research goal, come up with a method, run controlled experiments, and keep a change only when the measurements support it. <a href="https://arxiv.org/abs/2612.21234" target="_blank" rel="noopener">PreMortem</a> asks whether a model can tell which code changes will pay off before any of them are run, and a study of <a href="https://arxiv.org/abs/2612.31265" target="_blank" rel="noopener">decentralized agent swarms</a> looks at when several coding agents working together do better than one.</p>
-
-                <p><a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener">Hard2Verify</a>, our ACL 2026 paper, asks whether verifiers can find the faulty step in a solution to an open-ended mathematics problem instead of only grading its final answer. <a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener">SFR-DeepResearch</a> uses reinforcement learning to train a single agent that reasons and searches on its own, and a related project <a href="https://arxiv.org/abs/2510.13913" target="_blank" rel="noopener">synthesizes training data for web agents</a> of progressively increasing difficulty. A second thread makes mixture-of-experts models cheaper to train, from <a href="https://arxiv.org/abs/2601.17111" target="_blank" rel="noopener">Least-Loaded Expert Parallelism</a> at ICML 2026 to <a href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener">Flattening Every Memory Peak</a> at ICLR 2027.</p>
+                <div class="lab" id="lab">
+                    <h2 class="lab-title">Follow an idea through my research</h2>
+                    <ol class="lab-steps">
+                        <li><a href="https://arxiv.org/abs/2509.06283" target="_blank" rel="noopener"><span class="lab-verb">Find an idea</span> <span class="lab-paper">SFR-DeepResearch</span></a></li>
+                        <li><a href="https://arxiv.org/abs/2612.21234" target="_blank" rel="noopener"><span class="lab-verb">Guess if it pays off</span> <span class="lab-paper">PreMortem</span></a></li>
+                        <li><a href="https://arxiv.org/abs/2609.14306" target="_blank" rel="noopener"><span class="lab-verb">Train within memory</span> <span class="lab-paper">Flattening Every Memory Peak</span></a></li>
+                        <li><a href="https://arxiv.org/abs/2510.13744" target="_blank" rel="noopener"><span class="lab-verb">Check every step</span> <span class="lab-paper">Hard2Verify</span></a></li>
+                        <li><a href="https://sfr-autornd.github.io/" target="_blank" rel="noopener"><span class="lab-verb">Keep what holds up</span> <span class="lab-paper">SFR-AutoR&amp;D</span></a></li>
+                    </ol>
+                    <div class="lab-stage" aria-hidden="true"></div>
+                    <div class="lab-bar">
+                        <div class="lab-controls">
+                            <div class="lab-sizes" role="group" aria-label="Number of agents">
+                                <span aria-hidden="true">Agents</span>
+                                <button type="button" data-agents="1" aria-pressed="false">1</button>
+                                <button type="button" data-agents="4" aria-pressed="true">4</button>
+                                <button type="button" data-agents="12" aria-pressed="false">12</button>
+                            </div>
+                            <button class="icon-btn lab-pause" type="button" aria-label="Pause animation">
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="bars" d="M9 6v12M15 6v12"/><path class="play" d="M8 5.5v13l11-6.5z"/></svg>
+                            </button>
+                            <span class="lab-count"></span>
+                        </div>
+                        <p class="lab-note"><span class="lab-note-text">Four agents try more ideas than one.</span> See <a href="https://arxiv.org/abs/2612.31265" target="_blank" rel="noopener">Decentralized Agent Swarms</a>.</p>
+                    </div>
+                </div>
             </section>
 
             <section id="research">
